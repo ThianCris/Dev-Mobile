@@ -1,0 +1,12 @@
+[
+    {
+        "feed_publisher_name": "Bus2",
+        "feed_publisher_url": "https://bus2.app",
+        "feed_contact_email": "suporte@bus2.me",
+        "feed_contact_url": "https://bus2.app/form-page.html",
+        "feed_lang": "pt-BR",
+        "feed_start_date": "20230907",
+        "feed_end_date": "20270315",
+        "feed_version": "202603181455"
+    }
+]

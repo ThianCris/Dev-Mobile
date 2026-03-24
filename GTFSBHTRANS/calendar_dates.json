@@ -1,0 +1,337 @@
+[
+    {
+        "service_id": "307683",
+        "date": "20230907",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "307680",
+        "date": "20230907",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "307682",
+        "date": "20230907",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307679",
+        "date": "20230907",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307683",
+        "date": "20231102",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "307680",
+        "date": "20231102",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "307682",
+        "date": "20231102",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307679",
+        "date": "20231102",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307683",
+        "date": "20231115",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "307680",
+        "date": "20231115",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "307682",
+        "date": "20231115",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307679",
+        "date": "20231115",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307680",
+        "date": "20231225",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "307683",
+        "date": "20231225",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "307682",
+        "date": "20231225",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307679",
+        "date": "20231225",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307683",
+        "date": "20240101",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "307680",
+        "date": "20240101",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "307682",
+        "date": "20240101",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307679",
+        "date": "20240101",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307681",
+        "date": "20240210",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307684",
+        "date": "20240210",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307680",
+        "date": "20240211",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307683",
+        "date": "20240211",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307679",
+        "date": "20240212",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307679",
+        "date": "20240213",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307679",
+        "date": "20240214",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307683",
+        "date": "20240329",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "307680",
+        "date": "20240329",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "307682",
+        "date": "20240329",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307679",
+        "date": "20240329",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307683",
+        "date": "20240501",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "307680",
+        "date": "20240501",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "307682",
+        "date": "20240501",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307679",
+        "date": "20240501",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307684",
+        "date": "20250301",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307681",
+        "date": "20250301",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307683",
+        "date": "20250302",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307680",
+        "date": "20250302",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307682",
+        "date": "20250303",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307679",
+        "date": "20250303",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307682",
+        "date": "20250304",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307679",
+        "date": "20250304",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307679",
+        "date": "20250305",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307682",
+        "date": "20250305",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307679",
+        "date": "20251208",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307682",
+        "date": "20251208",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "447985",
+        "date": "20260214",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "447989",
+        "date": "20260214",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "307684",
+        "date": "20260214",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307681",
+        "date": "20260214",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "447982",
+        "date": "20260215",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "447986",
+        "date": "20260215",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "307683",
+        "date": "20260215",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307680",
+        "date": "20260215",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "447984",
+        "date": "20260216",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "447988",
+        "date": "20260216",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "307682",
+        "date": "20260216",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307679",
+        "date": "20260216",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "447982",
+        "date": "20260217",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "447986",
+        "date": "20260217",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "307679",
+        "date": "20260217",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307682",
+        "date": "20260217",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "447983",
+        "date": "20260218",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "447987",
+        "date": "20260218",
+        "exception_type": "1"
+    },
+    {
+        "service_id": "307682",
+        "date": "20260218",
+        "exception_type": "2"
+    },
+    {
+        "service_id": "307679",
+        "date": "20260218",
+        "exception_type": "2"
+    }
+]
